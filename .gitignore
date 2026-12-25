@@ -1,0 +1,16 @@
+# Outils, dépendances et résultats : se refabriquent
+node_modules/
+.outils/
+dist/
+
+# Système
+.DS_Store
+Thumbs.db
+*.log
+
+# Jamais de clés ni de données
+.env*
+*.bin
+*.pem
+*.p12
+*.pfx

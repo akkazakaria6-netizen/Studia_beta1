@@ -1,0 +1,131 @@
+:root {
+  --c0: #5841CE; --c1: #B6A7FF; --c2: #907BFF;
+  --fill: var(--c0); --accent: var(--c0); --bg: #F6F7FA; --card: #fff; --ink: #1c1c22; --soft: #6b6c78; --faint: #9a9ba6;
+  --line: rgb(20 20 40 / .07); --hover: rgb(20 20 40 / .045); --side: rgb(255 255 255 / .55); --lift: 0 1px 2px rgb(20 20 50 / .04), 0 6px 18px rgb(20 20 50 / .05);
+  --glow: 13%; --warn: #b45309; --ok: #1a8f4c; --bad: #c8322d;
+  color-scheme: light;
+  font: 14px/1.45 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+}
+:root[data-dark] {
+  --accent: var(--c1); --bg: #191A1E; --card: #26272D; --ink: #f1f1f5; --soft: #a9aab6; --faint: #7d7e8a;
+  --line: rgb(255 255 255 / .09); --hover: rgb(255 255 255 / .06); --side: rgb(30 31 36 / .6); --lift: 0 1px 2px rgb(0 0 0 / .2), 0 6px 18px rgb(0 0 0 / .18); --glow: 16%; --warn: #f5b04c; --ok: #4cc983; --bad: #ff7b74;
+  color-scheme: dark;
+}
+:root[data-palette=ocean] { --c0: #0866BA; --c1: #73C8FF; --c2: #16B7C7 } :root[data-palette=foret] { --c0: #007654; --c1: #63DAB8; --c2: #54B878 }
+:root[data-palette=framboise] { --c0: #B52562; --c1: #FF98BC; --c2: #F47D8B } :root[data-palette=ambre] { --c0: #AC4A0C; --c1: #FFB974; --c2: #F2AA34 }
+:root[data-palette=graphite] { --c0: #40516B; --c1: #BCD0E8; --c2: #8397B4 }
+
+* { box-sizing: border-box; margin: 0 }
+html, body, #app { height: 100% }
+body { color: var(--ink); background: radial-gradient(62vmax at 100% 0, color-mix(in srgb, var(--c2) var(--glow), transparent), transparent), radial-gradient(55vmax at 0 100%, color-mix(in srgb, var(--c0) calc(var(--glow) * .8), transparent), transparent), var(--bg); overflow: hidden; user-select: none; -webkit-user-select: none }
+button, input { font: inherit; color: inherit }
+button { border: 0; background: none; cursor: default; text-align: left }
+h1, h2, h3 { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; font-weight: 700; letter-spacing: -.01em; line-height: 1.2 }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.i { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none }
+::-webkit-scrollbar { width: 12px; height: 12px } ::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--ink) 22%, transparent); border: 4px solid transparent; background-clip: content-box; border-radius: 8px } ::-webkit-scrollbar-thumb:hover { background-color: color-mix(in srgb, var(--ink) 40%, transparent) }
+.muted { color: var(--soft) } .small { font-size: 12px } .strong { font-weight: 600 } .nowrap { white-space: nowrap } .grow { flex: 1; min-width: 0 }
+.clip { overflow: hidden; text-overflow: ellipsis; white-space: nowrap } .clip2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden }
+
+/* Window */
+.shell { display: grid; grid-template-columns: 252px 1fr; height: 100% }
+.side { display: flex; flex-direction: column; min-height: 0; background: var(--side); border-right: 1px solid var(--line) }
+.brand { display: flex; align-items: center; gap: 9px; padding: 11px 16px 10px; font: 700 19px "Segoe UI Variable Display", "Segoe UI", system-ui; -webkit-app-region: drag }
+.brand img { width: 34px; height: 34px } .brand small { font-size: 10px; font-weight: 700; letter-spacing: .04em; color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); padding: 2px 7px; border-radius: 9px }
+.mac .brand { padding-top: 42px }
+.side nav { flex: 1; overflow-y: auto; padding: 2px 10px 10px }
+.side h4 { font-size: 11.5px; font-weight: 600; color: var(--soft); padding: 16px 10px 5px }
+.row { position: relative; display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 9px; border-radius: 10px; margin-bottom: 1px; transition: background .12s }
+.row:hover { background: var(--hover) } .row.on { color: var(--accent); font-weight: 600 }
+.row.on::before { content: ""; position: absolute; inset: 0; border-radius: 10px; background: color-mix(in srgb, var(--accent) 15%, transparent); view-transition-name: pill; z-index: -1 }
+.side nav { isolation: isolate }
+.row small { display: block; font-size: 11px; font-weight: 400; color: var(--soft) }
+.count { font-size: 11px; font-weight: 700; padding: 1px 7px; border-radius: 9px; color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent) } .on .count { color: #fff; background: var(--fill) }
+.tag { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 8px; font-size: 10.5px; font-weight: 700; color: var(--p1); background: color-mix(in srgb, var(--p0) 17%, transparent); flex: none } [data-dark] .tag { color: color-mix(in srgb, var(--p0) 70%, #fff) }
+.me { display: flex; align-items: center; gap: 10px; padding: 11px 12px; border-top: 1px solid var(--line) }
+.me .face { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--fill); color: #fff; font-size: 12px; font-weight: 700; flex: none }
+
+.main { display: flex; flex-direction: column; min-width: 0; min-height: 0 }
+.bar { display: flex; align-items: center; gap: 8px; height: 46px; padding: 0 14px 0 18px; border-bottom: 1px solid var(--line); -webkit-app-region: drag; flex: none }
+.bar > * { -webkit-app-region: no-drag } .bar .name { -webkit-app-region: drag; font-weight: 600 }
+.win .bar { padding-right: 150px }
+.round { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; color: var(--soft); transition: background .12s, color .12s } .round:hover { background: var(--hover); color: var(--ink) } .round:disabled { opacity: .35 }
+.find { display: flex; align-items: center; gap: 8px; height: 32px; padding: 0 12px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); color: var(--soft) } .find .i { width: 15px; height: 15px }
+.find input { border: 0; background: none; outline: 0; width: 170px; color: var(--ink) } .find:focus-within { border-color: var(--accent) } button.find:hover { color: var(--ink) } kbd { font: 11px "Segoe UI", system-ui; padding: 1px 5px; border-radius: 5px; background: var(--hover) }
+#page { flex: 1; overflow-y: auto; min-height: 0; view-transition-name: page; outline: 0 }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 24px 28px 40px; display: flex; flex-direction: column; gap: 24px }
+.wrap.narrow { max-width: 860px }
+.banner { display: flex; align-items: center; gap: 12px; padding: 10px 18px; background: color-mix(in srgb, var(--accent) 11%, var(--card)); border-bottom: 1px solid var(--line) } .banner > .i { color: var(--accent) }
+
+/* Pieces */
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--lift); padding: 16px }
+.lift { transition: transform .2s cubic-bezier(.2,.8,.3,1), box-shadow .2s, border-color .2s } .lift:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--p0, var(--accent)) 45%, transparent); box-shadow: 0 10px 28px color-mix(in srgb, var(--p0, var(--accent)) 22%, transparent) } .lift:active { transform: scale(.985) }
+.head { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 12px } .head h2 { font-size: 20px }
+.linkish { color: var(--accent); border-radius: 6px } .linkish:hover { text-decoration: underline }
+.btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 15px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); font-weight: 600; white-space: nowrap; transition: background .12s, transform .12s } .btn:hover { background: color-mix(in srgb, var(--accent) 8%, var(--card)) } .btn:active { transform: scale(.97) } .btn:disabled { opacity: .5 }
+.btn.primary { background: var(--fill); border-color: transparent; color: #fff } .btn.primary:hover { background: color-mix(in srgb, var(--fill) 88%, #fff) } .btn .i { width: 16px; height: 16px }
+.btn.big { padding: 12px 24px; border-radius: 24px; font-size: 15px }
+.btns { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+.chips { display: flex; gap: 7px; flex-wrap: wrap } .chip { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); font-weight: 500; transition: background .12s } .chip:hover { background: color-mix(in srgb, var(--accent) 8%, var(--card)) } .chip.on { background: var(--fill); color: #fff; border-color: transparent } .chip small { opacity: .7 } .chip .i { width: 14px; height: 14px }
+.seg { display: inline-flex; padding: 3px; border-radius: 11px; background: var(--hover); gap: 2px } .seg button { padding: 5px 14px; border-radius: 8px; font-weight: 500; color: var(--soft) } .seg button.on { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgb(0 0 0 / .1) }
+.empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; padding: 44px 24px; color: var(--soft) } .empty img { width: 132px; height: 132px } .empty h3 { color: var(--ink); font-size: 18px } .empty p { max-width: 420px } .empty .btn { margin-top: 8px }
+.loading { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 48px; color: var(--soft) }
+.spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--accent) 25%, transparent); border-top-color: var(--accent); animation: spin .8s linear infinite; flex: none } @keyframes spin { to { rotate: 1turn } }
+.warn { display: flex; align-items: center; gap: 8px; color: var(--warn) }
+.fresh { font-size: 9px; font-weight: 800; letter-spacing: .03em; padding: 2px 6px; border-radius: 8px; background: var(--fill); color: #fff; white-space: nowrap }
+
+/* Home */
+.hero { position: relative; display: flex; align-items: center; overflow: hidden; color: #fff; border-radius: 26px; padding: 26px 20px 26px 32px; min-height: 212px; box-shadow: 0 14px 34px color-mix(in srgb, var(--c0) 28%, transparent);
+  background: radial-gradient(50% 120% at 88% 10%, color-mix(in srgb, var(--c1) 70%, transparent), transparent), radial-gradient(46% 100% at 30% 125%, rgb(0 0 0 / .22), transparent), linear-gradient(135deg, var(--c0), color-mix(in srgb, var(--c0) 45%, var(--c2))) }
+.hero h1 { font-size: 36px; margin: 6px 0 8px } .hero p { font-size: 16px; opacity: .95; max-width: 620px } .hero .btns { margin-top: 18px }
+.hero .art { width: 240px; height: 240px; margin: -22px 0; filter: drop-shadow(0 16px 16px rgb(0 0 0 / .28)); transition: transform .45s cubic-bezier(.2,.8,.3,1); transform: perspective(700px) rotateY(calc(var(--mx, 0) * 9deg)) rotateX(calc(var(--my, 0) * -7deg)) translate(calc(var(--mx, 0) * 8px), calc(var(--my, 0) * 6px)) }
+.hero .btn { background: rgb(255 255 255 / .18); color: #fff; border-color: rgb(255 255 255 / .35) } .hero .btn.solid { background: #fff; color: var(--c0); border-color: transparent }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px } .stat { display: flex; align-items: center; gap: 14px; width: 100% } .stat b { display: block; font: 700 27px/1.1 "Segoe UI Variable Display", "Segoe UI", system-ui } .stat .box { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; color: var(--t); background: color-mix(in srgb, var(--t) 14%, transparent) }
+.scroller { display: flex; gap: 14px; overflow-x: auto; margin: -6px -28px; padding: 6px 28px 10px; scrollbar-width: none }
+.card.exam { width: 226px; flex: none; display: flex; flex-direction: column; gap: 5px } .card.exam .top { display: flex; justify-content: space-between; align-items: flex-start; height: 52px } .card.exam img { width: 70px; height: 70px; margin: -8px -6px 0 0 } .card.exam b { min-height: 40px; flex: none } .pill { align-self: flex-start; font-size: 12px; font-weight: 700; color: #fff; padding: 4px 10px; border-radius: 12px; background: linear-gradient(90deg, var(--p0), var(--p1)); white-space: nowrap }
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(236px, 1fr)); gap: 16px }
+.tile { display: flex; flex-direction: column; width: 100%; padding: 0; overflow: hidden } .tile .art { flex: none; position: relative; height: 112px; background: linear-gradient(135deg, color-mix(in srgb, var(--p0) 24%, transparent), color-mix(in srgb, var(--p1) 20%, transparent)) } .tile .art img { position: absolute; right: 8px; top: -4px; width: 124px; height: 124px; transition: transform .35s cubic-bezier(.2,.8,.3,1) } .tile:hover .art img { transform: scale(1.06) rotate(-3deg) }
+.tile .code { position: absolute; left: 12px; top: 12px; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 11px; background: var(--card) } .tile .txt { flex: 1; display: flex; flex-direction: column; justify-content: space-between; padding: 12px 14px 14px } .tile b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 40px }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 22px } .two > * { min-width: 0 }
+.line { display: flex; align-items: center; gap: 12px; width: 100%; padding: 8px; border-radius: 11px; transition: background .12s } .line:hover { background: var(--hover) } .line .mark { width: 5px; height: 36px; border-radius: 3px; background: linear-gradient(var(--p0, var(--faint)), var(--p1, var(--faint))); flex: none } .late { color: var(--bad) } .soon { color: var(--warn) }
+.lines { padding: 8px }
+
+/* Course */
+.title { display: flex; align-items: center; gap: 16px; padding: 14px 18px 14px 26px; border-radius: 24px; border: 1px solid color-mix(in srgb, var(--p0) 18%, transparent); background: linear-gradient(135deg, color-mix(in srgb, var(--p0) 17%, transparent), color-mix(in srgb, var(--p1) 17%, transparent)) } [data-dark] .title { background: linear-gradient(135deg, color-mix(in srgb, var(--p0) 30%, transparent), color-mix(in srgb, var(--p1) 30%, transparent)) } .title h1 { font-size: 29px; margin: 5px 0 10px } .title img { width: 158px; height: 158px; margin: -10px 0; filter: drop-shadow(0 10px 12px color-mix(in srgb, var(--p1) 35%, transparent)) }
+.title .chip { font-size: 12px; font-weight: 600; padding: 5px 11px } .title .chip.strong { color: #fff; border-color: transparent; background: linear-gradient(90deg, var(--p0), var(--p1)) }
+.part h3 { font-size: 17px; margin-bottom: 8px } .part .rich { color: var(--soft); margin-bottom: 10px } .sub { margin: 10px 0 4px 10px; padding-left: 14px; border-left: 2px solid var(--line) } .sub h4 { font-size: 14.5px; margin-bottom: 5px }
+.part { content-visibility: auto; contain-intrinsic-size: auto 260px }
+.item { display: flex; align-items: center; gap: 4px } .item .line { flex: 1; min-width: 0 } .ic { display: grid; place-items: center; width: 33px; height: 33px; border-radius: 9px; color: var(--t); background: color-mix(in srgb, var(--t) 14%, transparent); flex: none } .item .round { opacity: 0 } .item:hover .round, .item .round.on, .item .round:focus-visible { opacity: 1 } .item .round.on { color: var(--accent) } .round.on .i { fill: currentColor }
+.t-red { --t: #e0443e } .t-orange { --t: #e8811c } .t-blue { --t: #2f7bea } .t-green { --t: #26a35a } .t-brown { --t: #9a6b45 } .t-purple { --t: #8d4fe0 } .t-teal { --t: #159aa5 } .t-indigo { --t: #5a5be0 } .t-pink { --t: #e2457f } .t-cyan { --t: #1391c4 } .t-mint { --t: #12a387 } .t-gray { --t: #81838f }
+.files { padding-left: 52px } .files .line { padding: 6px 8px }
+.state { display: grid; place-items: center; width: 22px; height: 22px; color: var(--faint) } .state.current { color: var(--ok) } .state.outdated { color: var(--warn) } .ring { width: 18px; height: 18px; border-radius: 50%; background: conic-gradient(var(--accent) calc(var(--v) * 1%), color-mix(in srgb, var(--accent) 20%, transparent) 0); -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 3px), #000 0) }
+.turn { transition: rotate .18s } .turn.open { rotate: 90deg }
+.rich { line-height: 1.55; overflow-wrap: anywhere; user-select: text; -webkit-user-select: text } .rich > * + *, .rich li + li { margin-top: 6px } .rich ul, .rich ol { padding-left: 22px } .rich a { color: var(--accent) } .rich img { max-width: 100%; height: auto; border-radius: 8px; vertical-align: middle } .rich h1, .rich h2, .rich h3, .rich h4, .rich h5 { font-size: 1.1em; color: var(--ink) } .rich table { border-collapse: collapse; max-width: 100%; display: block; overflow-x: auto } .rich td, .rich th { border: 1px solid var(--line); padding: 6px 10px; text-align: left } .rich pre, .rich code { font: 12.5px Consolas, monospace; background: var(--hover); border-radius: 6px; padding: 1px 5px } .rich pre { padding: 10px; overflow-x: auto } .rich .media { display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px; border-radius: 16px; border: 1px solid var(--line); text-decoration: none; font-weight: 600 }
+.fold { max-height: 110px; overflow: hidden; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent) }
+.post { display: flex; flex-direction: column; gap: 10px } .post .who { display: flex; align-items: center; gap: 10px } .face.soft { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; font-weight: 700; color: var(--accent); background: color-mix(in srgb, var(--accent) 15%, transparent) }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 7px 18px } .facts dt { color: var(--soft) }
+
+/* Timetable */
+.week { display: grid; grid-template-columns: 50px repeat(var(--days), minmax(0, 1fr)); padding: 0; overflow: hidden } .week .dh { padding: 10px 6px; text-align: center; color: var(--soft); border-bottom: 1px solid var(--line); border-left: 1px solid var(--line); font-weight: 500 } .week .dh b { display: block; font-size: 17px; color: var(--ink) } .week .dh.now b { display: grid; place-items: center; width: 30px; height: 30px; margin: 0 auto; border-radius: 50%; color: #fff; background: var(--fill) } .week .dh.corner { border-left: 0 } .week .off { font-size: 11px; color: var(--accent); font-weight: 600 }
+.col { position: relative; height: calc(var(--hours) * 52px); border-left: 1px solid var(--line); background: repeating-linear-gradient(transparent 0 51px, var(--line) 51px 52px) } .hours { position: relative; height: calc(var(--hours) * 52px) } .hours span { position: absolute; right: 8px; font-size: 11px; color: var(--faint); transform: translateY(-50%) }
+.les { position: absolute; display: flex; flex-direction: column; justify-content: flex-start; left: calc(var(--x) * 100% + 2px); width: calc(var(--w) * 100% - 4px); top: calc(var(--y) * 52px + 1px); height: calc(var(--h) * 52px - 3px); padding: 5px 7px 4px 10px; border-radius: 9px; overflow: hidden; font-size: 12px; line-height: 1.28; background: color-mix(in srgb, var(--p0) 17%, var(--card)); transition: filter .12s } .les::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 4px; background: linear-gradient(var(--p0), var(--p1)) } .les:hover { filter: brightness(.96) } .les b { flex: none } .les.exam { color: #fff; background: linear-gradient(135deg, var(--p0), var(--p1)) } .les.exam::before { display: none } .les span { opacity: .8 }
+.nowline { position: absolute; left: 0; right: 0; height: 2px; background: var(--bad); z-index: 2 } .nowline::before { content: ""; position: absolute; left: -4px; top: -3px; width: 8px; height: 8px; border-radius: 50%; background: var(--bad) }
+
+/* Panels */
+dialog { border: 0; padding: 0; margin: auto; color: var(--ink); background: var(--bg); border-radius: 22px; box-shadow: 0 30px 90px rgb(0 0 0 / .35); width: min(620px, calc(100vw - 60px)); max-height: calc(100vh - 90px); overflow: hidden } dialog[open] { display: flex; flex-direction: column; animation: rise .22s cubic-bezier(.2,.8,.3,1) } dialog::backdrop { background: rgb(15 15 25 / .35) } @keyframes rise { from { opacity: 0; transform: translateY(12px) scale(.98) } }
+.pan { display: flex; flex-direction: column; gap: 18px; padding: 24px 26px; overflow-y: auto } .pan h1 { font-size: 24px } .pan h3 { font-size: 15px; margin-bottom: 8px } .pan .foot { display: flex; justify-content: flex-end; gap: 8px }
+.field { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 13px; background: var(--card); border: 1px solid var(--line) } .field:focus-within { border-color: var(--accent) } .field input { flex: 1; border: 0; background: none; outline: 0; font-size: 15px } .results { display: flex; flex-direction: column; min-height: 220px; max-height: 340px; overflow-y: auto } .results .on { background: color-mix(in srgb, var(--accent) 13%, transparent) }
+.themes { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px } .theme { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 4px; border-radius: 13px; border: 2px solid transparent; font-size: 12px } .theme:hover { background: var(--hover) } .theme.on { border-color: var(--accent); font-weight: 600 } .theme i { width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(45deg, var(--a), var(--b)) }
+.menu { position: fixed; z-index: 20; min-width: 220px; padding: 6px; border-radius: 13px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 16px 44px rgb(0 0 0 / .22); animation: rise .14s } .menu button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 10px; border-radius: 8px } .menu button:hover, .menu button:focus-visible { background: var(--hover) } .menu hr { border: 0; border-top: 1px solid var(--line); margin: 5px 8px }
+
+/* Messages and downloads */
+#toast { position: fixed; bottom: 22px; left: calc(50% + 126px); transform: translateX(-50%); z-index: 30; pointer-events: none } #toast div { display: flex; align-items: center; gap: 10px; max-width: 560px; padding: 11px 16px; border-radius: 14px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 12px 36px rgb(0 0 0 / .2); animation: rise .2s; pointer-events: auto } #toast .i { color: var(--accent) }
+#hud { position: fixed; right: 18px; bottom: 18px; z-index: 25 } #toast:not(:empty) ~ #hud { bottom: 88px } #hud .card { width: 300px; padding: 14px; display: flex; flex-direction: column; gap: 10px; animation: rise .22s } .prog { height: 4px; border-radius: 2px; background: color-mix(in srgb, var(--accent) 18%, transparent); overflow: hidden; margin-top: 5px } .prog i { display: block; height: 100%; width: calc(var(--v) * 1%); background: var(--accent); border-radius: 2px; transition: width .15s } .prog.done i { background: var(--ok) } .prog.unknown i { width: 35%; animation: slide 1.1s ease-in-out infinite alternate } @keyframes slide { to { transform: translateX(185%) } }
+
+/* Sign-in */
+.hello { position: relative; display: grid; place-items: center; height: 100%; -webkit-app-region: drag } .hello .in { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; max-width: 520px; padding: 20px } .hello button, .hello .card { -webkit-app-region: no-drag } .hello .art { width: 200px; height: 200px; margin-bottom: -14px; filter: drop-shadow(0 18px 18px color-mix(in srgb, var(--c0) 26%, transparent)) } .hello h1 { font-size: 38px } .hello .pick { display: flex; align-items: center; gap: 14px; width: 390px; text-align: left; border: 2px solid var(--accent) } .hello .pick .ic { --t: var(--accent); width: 42px; height: 42px }
+.web { height: 100%; display: grid; place-items: center; color: var(--soft) }
+
+::view-transition-group(*) { animation-duration: .2s } ::view-transition-old(root), ::view-transition-new(root) { animation: none } ::view-transition-old(page) { animation: out .1s both } ::view-transition-new(page) { animation: in .22s both } @keyframes out { to { opacity: 0 } } @keyframes in { from { opacity: 0; transform: translateY(6px) } }
+@media (max-width: 1020px) { .shell { grid-template-columns: 216px 1fr } .hero .art { width: 170px; height: 170px } .hero h1 { font-size: 29px } .title img { width: 116px; height: 116px } .find kbd, .bar .find input { max-width: 110px } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation-duration: .01s !important; transition-duration: .01s !important } }

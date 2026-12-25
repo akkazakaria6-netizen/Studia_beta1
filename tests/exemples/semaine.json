@@ -1,0 +1,180 @@
+[
+{
+"id": "580228144:-1617757258:7:763656:10",
+"start": "2026-11-19T08:00:00",
+"end": "2026-11-19T14:00:00",
+"allDay": false,
+"description": "AJEC1007-B [Ateliers d&#39;int&#233;gration professionnelle]\r\n\r\n<br />\r\n\r\nISFSC\r\n\r\n<br />\r\n\r\n1AJE G1<br />1AJE G2<br />1AJE G3\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": [
+"Extérieur"
+],
+"modules": [
+"AJEC1007-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:763693:10",
+"start": "2026-11-16T09:00:00",
+"end": "2026-11-16T12:00:00",
+"allDay": false,
+"description": "AJEC1007-B [Ateliers d&#39;int&#233;gration professionnelle]\r\n\r\n<br />\r\n\r\n1AJE G1<br />1AJE G2<br />1AJE G3\r\n\r\n<br />\r\n\r\nAR11.1.02\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"AJEC1007-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:763701:10",
+"start": "2026-11-20T09:00:00",
+"end": "2026-11-20T12:00:00",
+"allDay": false,
+"description": "AJEC1007-A [Observation concepts et mise en œuvre (Vinci)]\r\n\r\n<br />\r\n\r\n1AJE\r\n\r\n<br />\r\n\r\nTL2.1.08\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": [
+"XL-Tilleul"
+],
+"modules": [
+"AJEC1007-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:763703:10",
+"start": "2026-11-16T13:00:00",
+"end": "2026-11-16T16:00:00",
+"allDay": false,
+"description": "AJEC1007-A [Observation concepts et mise en œuvre (Vinci)]\r\n\r\n<br />\r\n\r\n1AJE\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"AJEC1007-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:763707:10",
+"start": "2026-11-18T14:00:00",
+"end": "2026-11-18T17:00:00",
+"allDay": false,
+"description": "AJEC1007-C [Ateliers d&#39;int&#233;gration et &#233;valuation]\r\n\r\n<br />\r\n\r\n1AJE G1<br />1AJE G2<br />1AJE G3\r\n\r\n<br />\r\n\r\nAR5.0.02\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"AJEC1007-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:763730:10",
+"start": "2026-11-17T09:00:00",
+"end": "2026-11-17T11:00:00",
+"allDay": false,
+"description": "AJEI1002-D [Int&#233;gration des activit&#233;s et &#233;valuation]\r\n\r\n<br />\r\n\r\nISFSC\r\n\r\n<br />\r\n\r\n1AJE\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": null,
+"modules": [
+"AJEI1002-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:849401:10",
+"start": "2026-11-17T11:00:00",
+"end": "2026-11-17T13:00:00",
+"allDay": false,
+"description": "AJEI1002-C [Introduction &#224; la sociologie et &#224; la socialisation]\r\n\r\n<br />\r\n\r\nISFSC\r\n\r\n<br />\r\n\r\n1AJE\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": null,
+"modules": [
+"AJEI1002-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:849402:10",
+"start": "2026-11-17T14:00:00",
+"end": "2026-11-17T16:00:00",
+"allDay": false,
+"description": "AJEI1002-B [Aide &#224; la jeunesse]\r\n\r\n<br />\r\n\r\nISFSC\r\n\r\n<br />\r\n\r\n1AJE\r\n",
+"backgroundColor": "#FFBDAA",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL AJE ",
+"sites": null,
+"modules": [
+"AJEI1002-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+}
+]

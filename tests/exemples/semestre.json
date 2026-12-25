@@ -1,0 +1,5158 @@
+[
+{
+"id": "580228144:-1617757258:7:747064:2",
+"start": "2026-09-21T13:00:00",
+"end": "2026-09-21T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:3",
+"start": "2026-09-28T13:00:00",
+"end": "2026-09-28T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:4",
+"start": "2026-10-05T13:00:00",
+"end": "2026-10-05T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:5",
+"start": "2026-10-12T13:00:00",
+"end": "2026-10-12T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:6",
+"start": "2026-10-19T13:00:00",
+"end": "2026-10-19T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:9",
+"start": "2026-11-09T13:00:00",
+"end": "2026-11-09T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:10",
+"start": "2026-11-16T13:00:00",
+"end": "2026-11-16T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:11",
+"start": "2026-11-23T13:00:00",
+"end": "2026-11-23T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:12",
+"start": "2026-11-30T13:00:00",
+"end": "2026-11-30T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:13",
+"start": "2026-12-07T13:00:00",
+"end": "2026-12-07T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747064:14",
+"start": "2026-12-14T13:00:00",
+"end": "2026-12-14T17:00:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747066:3",
+"start": "2026-09-29T13:00:00",
+"end": "2026-09-29T15:00:00",
+"allDay": false,
+"description": "APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747066:4",
+"start": "2026-10-06T13:00:00",
+"end": "2026-10-06T15:00:00",
+"allDay": false,
+"description": "APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747066:5",
+"start": "2026-10-13T13:00:00",
+"end": "2026-10-13T15:00:00",
+"allDay": false,
+"description": "APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747066:8",
+"start": "2026-11-03T13:00:00",
+"end": "2026-11-03T15:00:00",
+"allDay": false,
+"description": "APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747066:9",
+"start": "2026-11-10T13:00:00",
+"end": "2026-11-10T15:00:00",
+"allDay": false,
+"description": "APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:1",
+"start": "2026-09-16T13:00:00",
+"end": "2026-09-16T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:2",
+"start": "2026-09-23T13:00:00",
+"end": "2026-09-23T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:3",
+"start": "2026-09-30T13:00:00",
+"end": "2026-09-30T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:4",
+"start": "2026-10-07T13:00:00",
+"end": "2026-10-07T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:5",
+"start": "2026-10-14T13:00:00",
+"end": "2026-10-14T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:6",
+"start": "2026-10-21T13:00:00",
+"end": "2026-10-21T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:8",
+"start": "2026-11-04T13:00:00",
+"end": "2026-11-04T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:10",
+"start": "2026-11-18T13:00:00",
+"end": "2026-11-18T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:11",
+"start": "2026-11-25T13:00:00",
+"end": "2026-11-25T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:12",
+"start": "2026-12-02T13:00:00",
+"end": "2026-12-02T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:13",
+"start": "2026-12-09T13:00:00",
+"end": "2026-12-09T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747069:14",
+"start": "2026-12-16T13:00:00",
+"end": "2026-12-16T15:00:00",
+"allDay": false,
+"description": "APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:1",
+"start": "2026-09-18T10:00:00",
+"end": "2026-09-18T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:2",
+"start": "2026-09-25T10:00:00",
+"end": "2026-09-25T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:3",
+"start": "2026-10-02T10:00:00",
+"end": "2026-10-02T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:4",
+"start": "2026-10-09T10:00:00",
+"end": "2026-10-09T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:5",
+"start": "2026-10-16T10:00:00",
+"end": "2026-10-16T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:6",
+"start": "2026-10-23T10:00:00",
+"end": "2026-10-23T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:8",
+"start": "2026-11-06T10:00:00",
+"end": "2026-11-06T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:9",
+"start": "2026-11-13T10:00:00",
+"end": "2026-11-13T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:10",
+"start": "2026-11-20T10:00:00",
+"end": "2026-11-20T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:11",
+"start": "2026-11-27T10:00:00",
+"end": "2026-11-27T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:12",
+"start": "2026-12-04T10:00:00",
+"end": "2026-12-04T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747076:13",
+"start": "2026-12-11T10:00:00",
+"end": "2026-12-11T12:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:1",
+"start": "2026-09-14T10:00:00",
+"end": "2026-09-14T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:2",
+"start": "2026-09-21T10:00:00",
+"end": "2026-09-21T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:3",
+"start": "2026-09-28T10:00:00",
+"end": "2026-09-28T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:4",
+"start": "2026-10-05T10:00:00",
+"end": "2026-10-05T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:5",
+"start": "2026-10-12T10:00:00",
+"end": "2026-10-12T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:6",
+"start": "2026-10-19T10:00:00",
+"end": "2026-10-19T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:9",
+"start": "2026-11-09T10:00:00",
+"end": "2026-11-09T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:10",
+"start": "2026-11-16T10:00:00",
+"end": "2026-11-16T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:11",
+"start": "2026-11-23T10:00:00",
+"end": "2026-11-23T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:12",
+"start": "2026-11-30T10:00:00",
+"end": "2026-11-30T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:13",
+"start": "2026-12-07T10:00:00",
+"end": "2026-12-07T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747077:14",
+"start": "2026-12-14T10:00:00",
+"end": "2026-12-14T12:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747212:1",
+"start": "2026-09-14T13:00:00",
+"end": "2026-09-14T15:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:1",
+"start": "2026-09-15T08:00:00",
+"end": "2026-09-15T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nAR5.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:2",
+"start": "2026-09-22T08:00:00",
+"end": "2026-09-22T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nAR5.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:3",
+"start": "2026-09-29T08:00:00",
+"end": "2026-09-29T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:4",
+"start": "2026-10-06T08:00:00",
+"end": "2026-10-06T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:5",
+"start": "2026-10-13T08:00:00",
+"end": "2026-10-13T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:6",
+"start": "2026-10-20T08:00:00",
+"end": "2026-10-20T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:8",
+"start": "2026-11-03T08:00:00",
+"end": "2026-11-03T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:9",
+"start": "2026-11-10T08:00:00",
+"end": "2026-11-10T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:10",
+"start": "2026-11-17T08:00:00",
+"end": "2026-11-17T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:11",
+"start": "2026-11-24T08:00:00",
+"end": "2026-11-24T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:12",
+"start": "2026-12-01T08:00:00",
+"end": "2026-12-01T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747221:13",
+"start": "2026-12-08T08:00:00",
+"end": "2026-12-08T10:00:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.1.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:1",
+"start": "2026-09-17T13:00:00",
+"end": "2026-09-17T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:2",
+"start": "2026-09-24T13:00:00",
+"end": "2026-09-24T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:3",
+"start": "2026-10-01T13:00:00",
+"end": "2026-10-01T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:4",
+"start": "2026-10-08T13:00:00",
+"end": "2026-10-08T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:5",
+"start": "2026-10-15T13:00:00",
+"end": "2026-10-15T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:6",
+"start": "2026-10-22T13:00:00",
+"end": "2026-10-22T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:8",
+"start": "2026-11-05T13:00:00",
+"end": "2026-11-05T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:9",
+"start": "2026-11-12T13:00:00",
+"end": "2026-11-12T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:10",
+"start": "2026-11-19T13:00:00",
+"end": "2026-11-19T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:11",
+"start": "2026-11-26T13:00:00",
+"end": "2026-11-26T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:12",
+"start": "2026-12-03T13:00:00",
+"end": "2026-12-03T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747551:13",
+"start": "2026-12-10T13:00:00",
+"end": "2026-12-10T15:00:00",
+"allDay": false,
+"description": "APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:1",
+"start": "2026-09-18T08:00:00",
+"end": "2026-09-18T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:2",
+"start": "2026-09-25T08:00:00",
+"end": "2026-09-25T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:3",
+"start": "2026-10-02T08:00:00",
+"end": "2026-10-02T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:4",
+"start": "2026-10-09T08:00:00",
+"end": "2026-10-09T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:5",
+"start": "2026-10-16T08:00:00",
+"end": "2026-10-16T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:6",
+"start": "2026-10-23T08:00:00",
+"end": "2026-10-23T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:8",
+"start": "2026-11-06T08:00:00",
+"end": "2026-11-06T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:9",
+"start": "2026-11-13T08:00:00",
+"end": "2026-11-13T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:10",
+"start": "2026-11-20T08:00:00",
+"end": "2026-11-20T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:11",
+"start": "2026-11-27T08:00:00",
+"end": "2026-11-27T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:12",
+"start": "2026-12-04T08:00:00",
+"end": "2026-12-04T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:13",
+"start": "2026-12-11T08:00:00",
+"end": "2026-12-11T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747560:14",
+"start": "2026-12-18T08:00:00",
+"end": "2026-12-18T10:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747577:1",
+"start": "2026-09-18T13:00:00",
+"end": "2026-09-18T15:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747577:2",
+"start": "2026-09-25T13:00:00",
+"end": "2026-09-25T15:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747577:3",
+"start": "2026-10-02T13:00:00",
+"end": "2026-10-02T15:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:1",
+"start": "2026-09-17T08:00:00",
+"end": "2026-09-17T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:2",
+"start": "2026-09-24T08:00:00",
+"end": "2026-09-24T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:3",
+"start": "2026-10-01T08:00:00",
+"end": "2026-10-01T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:4",
+"start": "2026-10-08T08:00:00",
+"end": "2026-10-08T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:5",
+"start": "2026-10-15T08:00:00",
+"end": "2026-10-15T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:6",
+"start": "2026-10-22T08:00:00",
+"end": "2026-10-22T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:8",
+"start": "2026-11-05T08:00:00",
+"end": "2026-11-05T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:9",
+"start": "2026-11-12T08:00:00",
+"end": "2026-11-12T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:10",
+"start": "2026-11-19T08:00:00",
+"end": "2026-11-19T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:11",
+"start": "2026-11-26T08:00:00",
+"end": "2026-11-26T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:12",
+"start": "2026-12-03T08:00:00",
+"end": "2026-12-03T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:13",
+"start": "2026-12-10T08:00:00",
+"end": "2026-12-10T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:754694:14",
+"start": "2026-12-17T08:00:00",
+"end": "2026-12-17T10:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:1",
+"start": "2026-09-15T15:00:00",
+"end": "2026-09-15T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:2",
+"start": "2026-09-22T15:00:00",
+"end": "2026-09-22T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:3",
+"start": "2026-09-29T15:00:00",
+"end": "2026-09-29T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:4",
+"start": "2026-10-06T15:00:00",
+"end": "2026-10-06T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:5",
+"start": "2026-10-13T15:00:00",
+"end": "2026-10-13T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:6",
+"start": "2026-10-20T15:00:00",
+"end": "2026-10-20T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:8",
+"start": "2026-11-03T15:00:00",
+"end": "2026-11-03T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:9",
+"start": "2026-11-10T15:00:00",
+"end": "2026-11-10T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:10",
+"start": "2026-11-17T15:00:00",
+"end": "2026-11-17T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:11",
+"start": "2026-11-24T15:00:00",
+"end": "2026-11-24T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803603:12",
+"start": "2026-12-01T15:00:00",
+"end": "2026-12-01T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: Q - R\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:811992:1",
+"start": "2026-09-18T15:00:00",
+"end": "2026-09-18T17:30:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:811992:2",
+"start": "2026-09-25T15:00:00",
+"end": "2026-09-25T17:30:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:811992:3",
+"start": "2026-10-02T15:00:00",
+"end": "2026-10-02T17:30:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:811992:4",
+"start": "2026-10-09T15:00:00",
+"end": "2026-10-09T17:30:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:811992:6",
+"start": "2026-10-23T15:00:00",
+"end": "2026-10-23T17:30:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:811992:8",
+"start": "2026-11-06T15:00:00",
+"end": "2026-11-06T17:30:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:1",
+"start": "2026-09-17T15:00:00",
+"end": "2026-09-17T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nAR5.2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:2",
+"start": "2026-09-24T15:00:00",
+"end": "2026-09-24T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:3",
+"start": "2026-10-01T15:00:00",
+"end": "2026-10-01T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:4",
+"start": "2026-10-08T15:00:00",
+"end": "2026-10-08T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:5",
+"start": "2026-10-15T15:00:00",
+"end": "2026-10-15T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:8",
+"start": "2026-11-05T15:00:00",
+"end": "2026-11-05T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:9",
+"start": "2026-11-12T15:00:00",
+"end": "2026-11-12T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:10",
+"start": "2026-11-19T15:00:00",
+"end": "2026-11-19T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:11",
+"start": "2026-11-26T15:00:00",
+"end": "2026-11-26T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:12",
+"start": "2026-12-03T15:00:00",
+"end": "2026-12-03T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838223:13",
+"start": "2026-12-10T15:00:00",
+"end": "2026-12-10T17:00:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851315:1",
+"start": "2026-09-16T15:00:00",
+"end": "2026-09-16T17:00:00",
+"allDay": false,
+"description": "Activit&#233;s rentr&#233;e/boost\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:2",
+"start": "2026-09-23T15:00:00",
+"end": "2026-09-23T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:3",
+"start": "2026-09-30T15:00:00",
+"end": "2026-09-30T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:4",
+"start": "2026-10-07T15:00:00",
+"end": "2026-10-07T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:5",
+"start": "2026-10-14T15:00:00",
+"end": "2026-10-14T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:6",
+"start": "2026-10-21T15:00:00",
+"end": "2026-10-21T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:8",
+"start": "2026-11-04T15:00:00",
+"end": "2026-11-04T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:10",
+"start": "2026-11-18T15:00:00",
+"end": "2026-11-18T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:11",
+"start": "2026-11-25T15:00:00",
+"end": "2026-11-25T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:12",
+"start": "2026-12-02T15:00:00",
+"end": "2026-12-02T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:13",
+"start": "2026-12-09T15:00:00",
+"end": "2026-12-09T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:851316:14",
+"start": "2026-12-16T15:00:00",
+"end": "2026-12-16T17:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874616:1",
+"start": "2026-09-15T10:10:00",
+"end": "2026-09-15T12:10:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874616:2",
+"start": "2026-09-22T10:10:00",
+"end": "2026-09-22T12:10:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874616:4",
+"start": "2026-10-06T10:10:00",
+"end": "2026-10-06T12:10:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874616:6",
+"start": "2026-10-20T10:10:00",
+"end": "2026-10-20T12:10:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874616:9",
+"start": "2026-11-10T10:10:00",
+"end": "2026-11-10T12:10:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874616:10",
+"start": "2026-11-17T10:10:00",
+"end": "2026-11-17T12:10:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874616:12",
+"start": "2026-12-01T10:10:00",
+"end": "2026-12-01T12:10:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746177:7",
+"start": "2026-10-26T08:00:00",
+"end": "2026-10-26T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;automne\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(62 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746178:7",
+"start": "2026-10-27T08:00:00",
+"end": "2026-10-27T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;automne\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(62 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746179:7",
+"start": "2026-10-28T08:00:00",
+"end": "2026-10-28T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;automne\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(63 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746180:7",
+"start": "2026-10-29T08:00:00",
+"end": "2026-10-29T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;automne\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746181:7",
+"start": "2026-10-30T08:00:00",
+"end": "2026-10-30T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;automne\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746182:15",
+"start": "2026-12-21T08:00:00",
+"end": "2026-12-21T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746182:16",
+"start": "2026-12-28T08:00:00",
+"end": "2026-12-28T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746183:15",
+"start": "2026-12-22T08:00:00",
+"end": "2026-12-22T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746183:16",
+"start": "2026-12-29T08:00:00",
+"end": "2026-12-29T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746184:15",
+"start": "2026-12-23T08:00:00",
+"end": "2026-12-23T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746184:16",
+"start": "2026-12-30T08:00:00",
+"end": "2026-12-30T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746185:15",
+"start": "2026-12-24T08:00:00",
+"end": "2026-12-24T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746185:16",
+"start": "2026-12-31T08:00:00",
+"end": "2026-12-31T18:00:00",
+"allDay": false,
+"description": "Cong&#233; d&#39;hiver\r\n\r\n<br />\r\n\r\n1AJE<br />1APS<br />1AUD<br />1BBM<br />1BBQ<br />1BCH<br />1BDI<br />1BIM<br />1BIN<br />1COS<br />1EDU<br />1EPS<br />1ERG<br />1ISG A<br />1ISG B<br />1ISG C<br />1ISG D<br />1KIN<br />1LOG<br />1ORT<br />(66 more...)\r\n\r\n<br />\r\n\r\nExt&#233;rieur\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Evénements",
+"sites": [
+"Extérieur"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747573:4",
+"start": "2026-10-09T13:00:00",
+"end": "2026-10-09T15:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747573:5",
+"start": "2026-10-16T13:00:00",
+"end": "2026-10-16T15:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nCOMODAL PROVISOIRE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:773319:14",
+"start": "2026-12-17T13:00:00",
+"end": "2026-12-17T15:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nEvaluation certificative - EvalMoodle\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nDist Synchrone\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:774859:6",
+"start": "2026-10-23T13:00:00",
+"end": "2026-10-23T15:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:774859:8",
+"start": "2026-11-06T13:00:00",
+"end": "2026-11-06T15:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:774916:9",
+"start": "2026-11-13T13:00:00",
+"end": "2026-11-13T16:00:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:774916:10",
+"start": "2026-11-20T13:00:00",
+"end": "2026-11-20T16:00:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:774916:11",
+"start": "2026-11-27T13:00:00",
+"end": "2026-11-27T16:00:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:774916:12",
+"start": "2026-12-04T13:00:00",
+"end": "2026-12-04T16:00:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:774916:13",
+"start": "2026-12-11T13:00:00",
+"end": "2026-12-11T16:00:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:803602:13",
+"start": "2026-12-08T15:00:00",
+"end": "2026-12-08T17:00:00",
+"allDay": false,
+"description": "APSV1160-A [Exercices Pratiques des Techniques Educatives et R&#233;&#233;ducatives]\r\n\r\n<br />\r\n\r\nPermanence: examen blanc\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1160-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:811991:5",
+"start": "2026-10-16T15:00:00",
+"end": "2026-10-16T17:00:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEN ALTERNANCE\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nDist Asynchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:838222:6",
+"start": "2026-10-22T15:10:00",
+"end": "2026-10-22T17:10:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nAR11.1.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:874615:11",
+"start": "2026-11-25T08:00:00",
+"end": "2026-11-25T10:00:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:886158:12",
+"start": "2026-12-02T11:30:00",
+"end": "2026-12-02T12:00:00",
+"allDay": false,
+"description": "Atelier r&#233;flexif sur les valeurs - PRESENCE OBLIGATOIRE\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nAR11.1.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747135:21",
+"start": "2027-02-03T13:00:00",
+"end": "2027-02-03T15:00:00",
+"allDay": false,
+"description": "APSV1080-C [P&#233;dagogie]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1080-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747136:21",
+"start": "2027-02-04T08:00:00",
+"end": "2027-02-04T10:00:00",
+"allDay": false,
+"description": "APSV1032-A [Fondements historiques et philosophiques de la psychologie 2]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nComodal<br />Dist Synchrone\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [],
+"modules": [
+"APSV1032-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:747140:21",
+"start": "2027-02-05T08:00:00",
+"end": "2027-02-05T10:00:00",
+"allDay": false,
+"description": "APSV1032-A [Fondements historiques et philosophiques de la psychologie 2]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1032-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:789108:21",
+"start": "2027-02-01T08:00:00",
+"end": "2027-02-01T10:00:00",
+"allDay": false,
+"description": "APSV1190-C [Statistiques 1]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.2.04\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:789112:21",
+"start": "2027-02-01T10:00:00",
+"end": "2027-02-01T12:00:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2\r\n\r\n<br />\r\n\r\nSC14.3.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1190-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:789120:21",
+"start": "2027-02-02T13:00:00",
+"end": "2027-02-02T15:00:00",
+"allDay": false,
+"description": "APSV1120-B [Soci&#233;t&#233;s et transitions]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR5.-1.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1120-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:793576:21",
+"start": "2027-02-03T15:00:00",
+"end": "2027-02-03T17:00:00",
+"allDay": false,
+"description": "APSV1182-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEn alternance\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1182-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:793582:21",
+"start": "2027-02-03T10:00:00",
+"end": "2027-02-03T12:15:00",
+"allDay": false,
+"description": "APSV1080-A [L&#233;gislation relative &#224; l&#39;aide &#224; la jeunesse et droit de la personne]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1080-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:793765:21",
+"start": "2027-02-05T10:00:00",
+"end": "2027-02-05T12:00:00",
+"allDay": false,
+"description": "APSV1120-A [Psychologie sociale]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1120-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:793771:21",
+"start": "2027-02-05T13:00:00",
+"end": "2027-02-05T15:00:00",
+"allDay": false,
+"description": "APSV1080-B [OP et tutelle PMS]\r\n\r\n<br />\r\n\r\nComodal provisoire\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01<br />Comodal\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1080-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:793774:21",
+"start": "2027-02-05T15:00:00",
+"end": "2027-02-05T17:00:00",
+"allDay": false,
+"description": "APSV1182-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nEn alternance\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1182-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:796236:21",
+"start": "2027-02-02T10:00:00",
+"end": "2027-02-02T12:00:00",
+"allDay": false,
+"description": "APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\n1APS G1<br />1APS G2<br />1APS G3<br />1APS G4\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:796871:21",
+"start": "2027-02-02T15:10:00",
+"end": "2027-02-02T17:10:00",
+"allDay": false,
+"description": "APSV1160-C [Exercices pratiques d&#39;examen psychologique]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.4.03\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:882190:21",
+"start": "2027-02-04T10:10:00",
+"end": "2027-02-04T12:10:00",
+"allDay": false,
+"description": "APSV1160-B [Techniques d&#39;observation]\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nSC14.2.05\r\n",
+"backgroundColor": "#D9F7D6",
+"textColor": "#000000",
+"department": null,
+"faculty": null,
+"eventCategory": "XL PSYCHO",
+"sites": [
+"XL-Science"
+],
+"modules": [
+"APSV1160-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:913907:17",
+"start": "2027-01-04T10:30:00",
+"end": "2027-01-04T12:30:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]<br />APSV1190-C [Statistiques 1]<br />APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\nDERU &#224; MOO\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-A",
+"APSV1190-C",
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:913913:17",
+"start": "2027-01-04T10:30:00",
+"end": "2027-01-04T12:30:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]<br />APSV1190-C [Statistiques 1]<br />APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\nMOR &#224; SOY\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.-1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-A",
+"APSV1190-C",
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:913918:17",
+"start": "2027-01-04T10:30:00",
+"end": "2027-01-04T12:30:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]<br />APSV1190-C [Statistiques 1]<br />APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\nSPE &#224; Z\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-A",
+"APSV1190-C",
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:913924:17",
+"start": "2027-01-04T10:30:00",
+"end": "2027-01-04T12:30:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]<br />APSV1190-C [Statistiques 1]<br />APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\nDe A &#224; DERR\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-A",
+"APSV1190-C",
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:913992:17",
+"start": "2027-01-06T11:00:00",
+"end": "2027-01-06T13:20:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nLocal ABS\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.1.08\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-C",
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914018:17",
+"start": "2027-01-06T11:00:00",
+"end": "2027-01-06T13:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nGroupes 3 -4- 5 - 7\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-C",
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914025:17",
+"start": "2027-01-06T11:00:00",
+"end": "2027-01-06T13:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nGroupes 1 - 2\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-C",
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914054:17",
+"start": "2027-01-06T11:00:00",
+"end": "2027-01-06T13:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nGroupes 6 -8\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.-1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-C",
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914061:17",
+"start": "2027-01-06T11:00:00",
+"end": "2027-01-06T13:00:00",
+"allDay": false,
+"description": "APSV1210-B [Psycholinguistique]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-C",
+"APSV1210-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914151:17",
+"start": "2027-01-07T09:00:00",
+"end": "2027-01-07T11:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nGroupes 1 -2 \r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A",
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914160:17",
+"start": "2027-01-07T09:00:00",
+"end": "2027-01-07T11:20:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nLocal ABS: tous les &#233;tudiants\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.1.07<br />AR14.1.08\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A",
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914169:17",
+"start": "2027-01-07T09:00:00",
+"end": "2027-01-07T11:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nGroupes 3 -4 -5 - 7\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A",
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914177:17",
+"start": "2027-01-07T09:00:00",
+"end": "2027-01-07T11:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\ngroupes 6 -8 \r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.-1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A",
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:914182:17",
+"start": "2027-01-07T09:00:00",
+"end": "2027-01-07T11:00:00",
+"allDay": false,
+"description": "APSV1210-A [Psychologie du d&#233;veloppement et d&#233;veloppement du langage]<br />APSV1210-C [Anglais]\r\n\r\n<br />\r\n\r\nEtudiants qui ne doivent passer soit Anglais soit Langage orale soit psycho dev. et soit &#233;tude du langage &#233;crit\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1210-A",
+"APSV1210-C"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916274:17",
+"start": "2027-01-08T16:00:00",
+"end": "2027-01-08T16:45:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nA &#224; DERR\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916275:17",
+"start": "2027-01-08T16:00:00",
+"end": "2027-01-08T16:45:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nDERU &#224; MOO\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916278:17",
+"start": "2027-01-08T16:00:00",
+"end": "2027-01-08T16:45:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nMOR &#224; SOY\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.-1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916291:17",
+"start": "2027-01-08T16:00:00",
+"end": "2027-01-08T16:45:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nSPER &#224; Z\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916294:17",
+"start": "2027-01-08T16:00:00",
+"end": "2027-01-08T16:50:00",
+"allDay": false,
+"description": "APSV1181-A [Sciences et promotion de la sant&#233; 1]\r\n\r\n<br />\r\n\r\nLocal ABS\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.0.01<br />AR5.0.02\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1181-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916514:18",
+"start": "2027-01-11T10:30:00",
+"end": "2027-01-11T11:15:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]<br />APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nA &#224; DER\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A",
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916515:18",
+"start": "2027-01-11T10:30:00",
+"end": "2027-01-11T11:15:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]<br />APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nDES &#224; NDO\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A",
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916518:18",
+"start": "2027-01-11T10:30:00",
+"end": "2027-01-11T11:15:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]<br />APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nVANDR &#224; Z\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A",
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916523:18",
+"start": "2027-01-11T10:30:00",
+"end": "2027-01-11T11:15:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]<br />APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nNI &#224; VANDER\r\n\r\n<br />\r\n\r\n1APS G1\r\n\r\n<br />\r\n\r\nAR5.-1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A",
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916527:18",
+"start": "2027-01-11T10:30:00",
+"end": "2027-01-11T11:25:00",
+"allDay": false,
+"description": "APSV1130-A [Psychologie g&#233;n&#233;rale]<br />APSV1130-B [Psychologie diff&#233;rentielle]\r\n\r\n<br />\r\n\r\nLocal ABS\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.1.07<br />AR14.1.08\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1130-A",
+"APSV1130-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916898:18",
+"start": "2027-01-15T14:00:00",
+"end": "2027-01-15T16:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nA &#224; DEF\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.0.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916899:18",
+"start": "2027-01-15T14:00:00",
+"end": "2027-01-15T16:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nDEJ &#224; MAT\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.-2.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916902:18",
+"start": "2027-01-15T14:00:00",
+"end": "2027-01-15T16:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nRE &#224; Z\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.-1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916906:18",
+"start": "2027-01-15T14:00:00",
+"end": "2027-01-15T16:00:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nMB &#224; RA\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR5.1.01\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:916912:18",
+"start": "2027-01-15T14:00:00",
+"end": "2027-01-15T16:20:00",
+"allDay": false,
+"description": "APSV1031-A [Fondements historiques et philosophiques de la psychologie 1]\r\n\r\n<br />\r\n\r\nLocal ABS\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.1.07<br />AR14.1.08\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1031-A"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:918712:17",
+"start": "2027-01-04T10:30:00",
+"end": "2027-01-04T12:50:00",
+"allDay": false,
+"description": "APSV1190-A [M&#233;thodologie et cadre de la recherche scientifique]<br />APSV1190-C [Statistiques 1]<br />APSV1190-D [Psychom&#233;trie]\r\n\r\n<br />\r\n\r\nLocal ABS\r\n\r\n<br />\r\n\r\n1APS\r\n\r\n<br />\r\n\r\nAR14.2.06<br />AR14.2.07\r\n",
+"backgroundColor": "#4444FF",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "XL Examens",
+"sites": [
+"XL-Arlon"
+],
+"modules": [
+"APSV1190-A",
+"APSV1190-C",
+"APSV1190-D"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746167:8",
+"start": "2026-11-02T07:00:00",
+"end": null,
+"allDay": true,
+"description": "Toussaint\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Congés légaux",
+"sites": null,
+"modules": null,
+"registerStatus": 1,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746168:9",
+"start": "2026-11-11T07:00:00",
+"end": null,
+"allDay": true,
+"description": "Armistice\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Congés légaux",
+"sites": null,
+"modules": null,
+"registerStatus": 1,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746169:15",
+"start": "2026-12-25T07:00:00",
+"end": null,
+"allDay": true,
+"description": "No&#235;l\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Congés légaux",
+"sites": null,
+"modules": null,
+"registerStatus": 1,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746170:16",
+"start": "2027-01-01T07:00:00",
+"end": null,
+"allDay": true,
+"description": "Nouvel An\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Congés légaux",
+"sites": null,
+"modules": null,
+"registerStatus": 1,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746164:2",
+"start": "2026-09-27T07:00:00",
+"end": null,
+"allDay": true,
+"description": "F&#234;te de la Communaut&#233; fran&#231;aise\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Congés légaux",
+"sites": null,
+"modules": null,
+"registerStatus": 1,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746165:7",
+"start": "2026-11-01T07:00:00",
+"end": null,
+"allDay": true,
+"description": "Toussaint\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Congés légaux",
+"sites": null,
+"modules": null,
+"registerStatus": 1,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+}
+]

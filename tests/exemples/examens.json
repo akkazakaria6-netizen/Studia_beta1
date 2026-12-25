@@ -1,0 +1,209 @@
+[
+{
+"id": "580228144:-1617757258:7:872314:17",
+"start": "2027-01-04T08:30:00",
+"end": "2027-01-04T10:30:00",
+"allDay": false,
+"description": "BBMV1240-A [Physique 1 - Th&#233;orie]<br />BBMV1240-B [Physique 1 - Exercices]<br />BCHV1040-C-a [Physique 1 : th&#233;orie]<br />BCHV1040-D-a [Physique 1 : exercices]\r\n\r\n<br />\r\n\r\nEvaluation &#233;crite\r\n\r\n<br />\r\n\r\nBBMV1240A-S0<br />BCHV1040-S0\r\n\r\n<br />\r\n\r\nCH43 A303<br />CH43 Aud A<br />CH43 Aud B<br />CH43 B11<br />CH43 B12<br />CH43 B13\r\n\r\n<br />\r\n\r\nTit : Prof\nCh43 Aud A : 1BCH (63et) + EBS 1BCH\nCh43 B11 : 1BBM de A  &#224; C (&#39;40et)\nCh43 B12 : 1BBM de D &#224; G (39et)\nCh43 Aud B : 1BBM de H &#224; O (50et)\nCh43 A303 : 1BBM de P &#224; Z (29et)\nCh43 B12 : 1BBM EBS\r\n",
+"backgroundColor": "#FF0000",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "BCH Présentiel",
+"sites": [
+"WOL-CH43"
+],
+"modules": [
+"BCHV1040-C-a",
+"BCHV1040-D-a",
+"BBMV1240-A",
+"BBMV1240-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:872315:17",
+"start": "2027-01-06T08:30:00",
+"end": "2027-01-06T10:30:00",
+"allDay": false,
+"description": "BBMV1260-1 [Math&#233;matiques]\r\n\r\n<br />\r\n\r\nEvaluation &#233;crite\r\n\r\n<br />\r\n\r\nBBMV1260-S0\r\n\r\n<br />\r\n\r\nCH43 Aud A<br />CH43 B11<br />CH43 B12<br />CH43 B13\r\n\r\n<br />\r\n\r\nTit : Prof\nCh43 AudA : 1BBM de A &#224; E (58 et)\nCh43 B11 : 1BBM de F &#224; M (48 et)\nCh43 B12 : 1BBM de N &#224; Z (34 et)\nCh43 B13 : 1BBM EBS\r\n",
+"backgroundColor": "#008000",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "BBM Présentiel",
+"sites": [
+"WOL-CH43"
+],
+"modules": [
+"BBMV1260-1"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:872330:18",
+"start": "2027-01-15T08:30:00",
+"end": "2027-01-15T11:00:00",
+"allDay": false,
+"description": "BBMV1220-1 [Biologie 1]<br />BCHV1400-1 [Biologie 1]\r\n\r\n<br />\r\n\r\nEvaluation &#233;crite !!!! 1BBM ECAM en face des arches !!!!\r\n\r\n<br />\r\n\r\nBBMV1220-S0<br />BCHV1400-S0\r\n\r\n<br />\r\n\r\nCH43 Aud B<br />CH43 B11<br />ECAM 2F51\r\n\r\n<br />\r\n\r\nTit : Prof\nCh43 Aud B : 1BCH (53 et)\nECAM 2F51 : 1BBM de A &#224; S (108 et)\nCh43 B11 : 1BBM de T &#224; Z (13et) +1BCH EBS + 1BBM EBS\r\n",
+"backgroundColor": "#FF0000",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "BCH Présentiel",
+"sites": [
+"WOL-CH43",
+"Ext-WOL-Ecam"
+],
+"modules": [
+"BBMV1220-1",
+"BCHV1400-1"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:872337:18",
+"start": "2027-01-11T08:15:00",
+"end": "2027-01-11T11:15:00",
+"allDay": false,
+"description": "BBMV1230-A [Chimie 1 - Th&#233;orie]<br />BBMV1230-B [Chimie 1 - Exercices]<br />BCHV1030-2 [Chimie g&#233;n&#233;rale 1]\r\n\r\n<br />\r\n\r\nEvaluation &#233;crite\r\n\r\n<br />\r\n\r\nBBMV1230A-S0<br />BCHV1030-S0\r\n\r\n<br />\r\n\r\nCH43 A303<br />CH43 Aud A<br />CH43 Aud B<br />CH43 B01<br />CH43 B11<br />CH43 B13\r\n\r\n<br />\r\n\r\nTit : Prof\nCh43 Aud A : 1BCH (59 et)\nCh43 Aud B : 1BBM de A &#224; B (55 et)\nCh43 B11 : 1BBM de C &#224; L (48 et)\nCh43 A303 : 1BBM de M &#224; S (37 et)\nCh43 B01 : 1BBM de T &#224; Z (16et)\nCh43 B13 : 1BBM EBS + 1BCH EBS\r\n",
+"backgroundColor": "#FF0000",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "BCH Présentiel",
+"sites": [
+"WOL-CH43"
+],
+"modules": [
+"BCHV1030-2",
+"BBMV1230-A",
+"BBMV1230-B"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:872339:19",
+"start": "2027-01-19T08:30:00",
+"end": "2027-01-19T10:30:00",
+"allDay": false,
+"description": "BBMV1290-1 [Introduction &#224; la chimie organique]<br />BCHV1300-1 [Intro Orga]\r\n\r\n<br />\r\n\r\nEvaluation &#233;crite\r\n\r\n<br />\r\n\r\nBBMV1290-S0<br />BCHV1300-S0\r\n\r\n<br />\r\n\r\nCH43 Aud A<br />CH43 Aud B<br />CH43 B11<br />CH43 B12<br />CH43 B13\r\n\r\n<br />\r\n\r\nTit : Prof\nCh43 Aud A : 1BCH (56et)\nCh43 B11 : 1BBM de A &#224; D (46et)\nCh43 B12 : 1BBM de E &#224; K (45et)\nCh43 AudB : 1BBM de L &#224; Z (50et)\nCh43 B13 : 1BCH EBS + 1BBM EBS\r\n",
+"backgroundColor": "#FF0000",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "BCH Présentiel",
+"sites": [
+"WOL-CH43"
+],
+"modules": [
+"BBMV1290-1",
+"BCHV1300-1"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:896583:17",
+"start": "2027-01-08T16:00:00",
+"end": "2027-01-08T17:30:00",
+"allDay": false,
+"description": "BBMV1250-1 [Physiologie 1]\r\n\r\n<br />\r\n\r\nExamen &#233;crit\r\n\r\n<br />\r\n\r\n1BBM\r\n\r\n<br />\r\n\r\nCH43 Aud A<br />CH43 Aud B<br />CH43 B13\r\n\r\n<br />\r\n\r\nTit : Prof\nCh43 Aud A : 1BBM de A &#224; H (64 et)\nCh43 Aud B : 1BBM de I &#224; Z (54 et)\nCh43 B13 : 1BBM EBS\r\n",
+"backgroundColor": "#008000",
+"textColor": "#ffffff",
+"department": "Biologie médicale",
+"faculty": null,
+"eventCategory": "BBM Présentiel",
+"sites": [
+"WOL-CH43"
+],
+"modules": [
+"BBMV1250-1"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:896590:19",
+"start": "2027-01-21T08:30:00",
+"end": "2027-01-21T10:30:00",
+"allDay": false,
+"description": "BBMV1200-1 [START]\r\n\r\n<br />\r\n\r\nExamen &#233;crit sur PC\r\n\r\n<br />\r\n\r\n1BBM\r\n\r\n<br />\r\n\r\nCH43 B21<br />CH43 B22\r\n\r\n<br />\r\n\r\nn = +/- 40\r\n",
+"backgroundColor": "#008000",
+"textColor": "#ffffff",
+"department": "Biologie médicale",
+"faculty": null,
+"eventCategory": "BBM Présentiel",
+"sites": [
+"WOL-CH43"
+],
+"modules": [
+"BBMV1200-1"
+],
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:943515:20",
+"start": "2027-01-28T14:00:00",
+"end": "2027-01-28T14:45:00",
+"allDay": false,
+"description": "SAR&#160; - infos relev&#233; de notes (teams)\r\n\r\n<br />\r\n\r\n1BBM<br />1BCH\r\n\r\n<br />\r\n\r\nDist Synchrone\r\n\r\n<br />\r\n\r\nPour comprendre o&#249; et comment lire tes r&#233;sultats et que faire ensuite\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE SAE (service aide étudiants)",
+"sites": [],
+"modules": null,
+"registerStatus": 0,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+},
+{
+"id": "580228144:-1617757258:7:746170:16",
+"start": "2027-01-01T07:00:00",
+"end": null,
+"allDay": true,
+"description": "Nouvel An\r\n",
+"backgroundColor": "#058AAE",
+"textColor": "#ffffff",
+"department": null,
+"faculty": null,
+"eventCategory": "HE Congés légaux",
+"sites": null,
+"modules": null,
+"registerStatus": 1,
+"studentMark": 0,
+"custom1": null,
+"custom2": null,
+"custom3": null
+}
+]
